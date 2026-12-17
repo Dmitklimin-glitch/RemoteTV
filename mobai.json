@@ -1,0 +1,11 @@
+{
+  "name": "TVRemote",
+  "project": "1ede8736-5918-413a-8b23-048b18ea8e3e"
+}
+
+{
+  "project_type": "flutter",
+  "build_commands": {
+    "ios": "flutter build ipa --release"
+  }
+}
